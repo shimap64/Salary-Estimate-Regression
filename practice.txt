@@ -1,3 +1,5 @@
 My first Git practice change
 Second line
 Second line
+Third line, written on a branch
+Third line, written on a branch
